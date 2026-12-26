@@ -1,0 +1,30 @@
+{
+  "name": "여행 기록·패스",
+  "short_name": "여행 패스",
+  "description": "여행 일정·QR 사진 고정 핀·주변 추천(자동 한글화)·번역·숙소 관리·경비·가족·친구 연락 목록·내 위치 보내기·eSIM 긴급 가이드·큰 글씨 SOS — 오프라인 우선, 데이터 0",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F5F7",
+  "theme_color": "#F4F5F7",
+  "categories": [
+    "travel",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
